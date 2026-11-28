@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    <header> 
+
+        <h1>Dandy's World: Update 1.0</h1>
+        <p>Welcome to Garddenveiw 1.0 Update! This is the official launch of Dandy's World. taking Dandy's World out of Alpha and into a Full release game</p>
+        
+        <button id="theme-toggle" class="theme-btn"> Switch to Showtime Mode</button>
+        
+        <nav>
+            <ul>
+                <li><a href="#update">1.0 Overview</a></li>
+                <li><a href="#roster">New Toons & Twisteds</a></li>
+                <li><a href="#labs">The Labs</a></li>
+                <li><a href="#lore">Lore Archive</a></li>
+                <li><a href="#patch">Patch Notes</a></li>
+            </ul>
+        </nav>
+        </header>
+
+        <main>
+        <section id="update">
+            <h2>1.0 Overview</h2>
+            <p>Update 1.0 marks the end of the Alpha phase and the end of the beginning and indtroducues a massive expainson to Gardenview Center.</p>
+            <p>Players can experience a completely refresd UI and UX overhaul. updated card system, 5+ new achievements badges, and a 4 people machines extraction coordination.</p>
+        </section>
+
+        <section id="roster">
+            <h2>New Lethal and Twisteds <span class="badge badge-lethal">LETHAL</span></h2>
+            <div class="card-grid">
+                <article class="card-grid">
+                    <h3>Dessa & Dioda</h3>
+                    <p>Dessa and Dioda join the update as new shopkeepers, bringing fresh interactions and there Twisted forms to survive against</p>
+                </article>
+
+                <article class="card">
+                    <h3>Ichorlings <span class="badge badge-new"> NEW</span></h3>
+                    <p>Ichorlings are half-made Toon experiments found lurking inside the Labs (You mostly find them sitting down watching TV, until you get the card from Dessa to freed them)</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="labs">
+            <h2>The Labs & Ambrosia <span class="badge badge-shops">10+ floors</span></h2>
+            <p>The Labs os a high difficulty game mode featuring 10+ new floors. higher density, and adaptive observation and coordinator mechanics</p>
+            <p>Complwting Lab tasks rewards players with Ambrosia, a new currency that can also be obtanied by converting Ichor at a 10:1 ratio.</p>
+        </section>
+
+        <section id="lore">
+            <h2>Gardenview Lore & Malfunction Incident</h2>
+            <details>
+                <summary>Click to decrypt Gardenview Archive</summary>
+                <p>Upadte 1.0 adds over 10,00 words of new lore and character dialogue uncovering the true orrgins of Gardenview Center.</p>
+                <p>Explore classifed logs and character intersctionx that finally reveal the evetns surrounding the Malfunction Incident.</p>
+            </details>
+        </section>
+
+        <section id="patch">
+            <h2>1.0 Patch Notes Checlist</h2>
+            <details>
+                <summary>View Gameplay & UI changes</summary>
+                <p>Quartet Machines: Coordinate with teamates on dual extractions machines during runs.</p>
+                <p>UI & Cardhaul: Navigate redesigned menus, updated floor cards, and track new 1.0 achievement badges</p>
+            </details>
+        </section>
+        </main>
+
+         <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('showtime-mode');
+      const isShowtime = document.body.classList.contains('showtime-mode');
+      toggleBtn.textContent = isShowtime ? 'Switch to Twisted Mode' : 'Switch to Showtime Mode';
+    });
+  </script>
+</body>
+</html>
